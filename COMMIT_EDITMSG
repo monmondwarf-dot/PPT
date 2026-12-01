@@ -1,0 +1,13 @@
+Thêm ppt-agent, slide-manager và settings.json
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+#
+# Initial commit
+#
+# Changes to be committed:
+#	new file:   .claude/agents/Slide-manager.md
+#	new file:   .claude/agents/ppt-agent.md
+#	new file:   .claude/settings.json
+#
